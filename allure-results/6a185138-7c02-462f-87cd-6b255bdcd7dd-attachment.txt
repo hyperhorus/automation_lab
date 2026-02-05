@@ -1,0 +1,3 @@
+
+[PASSED]: Foco cambiado a la nueva pestaña exitosamente.
+[PASSED]: Regreso a la ventana principal confirmado.
